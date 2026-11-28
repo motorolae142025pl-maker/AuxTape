@@ -1,5 +1,5 @@
 Easy use program for Cassette Tape Drives with a dedicated emulator and with sources
-**LICENSE CHANGE to.... GPLv3! but, MaCPL will live on in diff projects**
+**LICENSE CHANGE to.... Apache Liccense v2.0! but, MaCPL will live on in diff projects**
 There are 2 sets of 4 commands:
 Set #1. Real-Time Read/Write/Dir/Verify:
   Read: The Program listens to the FSK data and when youre finished just press Ctrl-C (before you need to insert the chosen Filename optionally, The Filename might be stored in the header)
